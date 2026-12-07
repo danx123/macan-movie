@@ -15,6 +15,12 @@
 
 ---
 
+<img width="1365" height="767" alt="Screenshot 2026-12-07 155923" src="https://github.com/user-attachments/assets/1b3f65c3-5cb5-4dc7-aee0-661817aade8a" />
+
+<img width="1365" height="767" alt="Screenshot 2026-12-07 155943" src="https://github.com/user-attachments/assets/49e7c83a-2b2b-46f3-910f-696b035c153c" />
+
+
+
 ## ✨ Key Features
 
 ### Playback
